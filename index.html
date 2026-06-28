@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WEATHER APP</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <h1>Weather App</h1>
+  
+  <div>
+    
+   <p> ☁️ Today's Weather</p>
+  <form onsubmit="getWeather(event)">
+    <input type="text" placeholder="Enter city name">
+  </form>
+    <h2 class="weather"></h2>
+    <h2 class="humidity"></h2>
+    <h2 class="country"></h2>
+    <h2 class="region"></h2>
+    <h2 class="date"></h2>
+
+</div>
+
+   <script src="https://cdn.jsdelivr.net/npm/axios@1.17.0/dist/axios.min.js"></script> 
+   <script src="./app.js"></script>
+
+</body>
+</html>
